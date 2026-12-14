@@ -2,7 +2,7 @@
 
 The network consists of one router, one switch, and six endpoint devices.
 
-![Network Topology](Screenshot)
+![Network Topology](Screenshots/01-network-topology.png)
 
 ## IP Addressing Table
 
