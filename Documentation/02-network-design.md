@@ -2,7 +2,7 @@
 
 The network consists of one router, one switch, and six endpoint devices.
 
-![Network Topology](Screenshots/01-network-topology.png)
+![Network Topology]([Screenshots/01-network-topology.png](https://github.com/jts-cloud/small-business-enterprise-network/blob/e29088025b4f62d26c1f118b85286b32f103fc47/Screenshots/01-network-topology.png))
 
 ## IP Addressing Table
 
